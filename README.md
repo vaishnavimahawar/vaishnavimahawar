@@ -1,33 +1,25 @@
-
 <p align="center">
   <a href="https://github.com/vaishnavimahawar">
-    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Vaishnavi%20Mahawar&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20%26%20Full-Stack%20Developer&descSize=20&descAlignY=65" width="100%" alt="Vaishnavi Mahawar"/>
+    <img src="./assets/header.svg" width="100%" alt="Vaishnavi Mahawar - Software Engineer, Backend and Full-Stack Developer"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=32&duration=2500&pause=1200&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=850&height=55&lines=%3E+building+scalable+Java+backends;%3E+crafting+full-stack+applications;%3E+learning%2C+building+and+growing+every+day" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=2500&pause=1200&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=850&height=50&lines=%3E+building+scalable+Java+backends;%3E+crafting+full-stack+applications;%3E+learning%2C+building+and+growing+every+day" alt="Typing animation"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vaishnavi-mahawar/">
-    <img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:mahawarvaishnavi21@gmail.com">
-    <img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/vaishnavimahawar">
-    <img src="https://img.shields.io/badge/GitHub-A21517?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-A21517?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-  </a>
+  <a href="https://www.linkedin.com/in/vaishnavi-mahawar/"><img src="https://img.shields.io/badge/LINKEDIN-A21517?style=flat-square" alt="LinkedIn"/></a>
+  <a href="https://github.com/vaishnavimahawar"><img src="https://img.shields.io/badge/GITHUB-A21517?style=flat-square" alt="GitHub"/></a>
+  <a href="mailto:mahawarvaishnavi21@gmail.com"><img src="https://img.shields.io/badge/EMAIL-A21517?style=flat-square" alt="Email"/></a>
+  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LEETCODE-A21517?style=flat-square" alt="LeetCode"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/45%25-Query%20Time%20Reduction-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="45% query time reduction"/>
-  <img src="https://img.shields.io/badge/100K+-Daily%20Active%20Users-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="100K+ daily active users"/>
-  <img src="https://img.shields.io/badge/400+-DSA%20Problems-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="400+ DSA problems"/>
+  <img src="https://img.shields.io/badge/45%25_QUERY_TIME_REDUCTION-ECBDD8?style=flat-square" alt="45% query time reduction"/>
+  <img src="https://img.shields.io/badge/100K%2B_DAILY_ACTIVE_USERS-ECBDD8?style=flat-square" alt="100K+ daily active users"/>
+  <img src="https://img.shields.io/badge/400%2B_DSA_PROBLEMS-ECBDD8?style=flat-square" alt="400+ DSA problems"/>
+  <img src="https://img.shields.io/badge/AWS_CERTIFIED-ECBDD8?style=flat-square" alt="AWS Certified Cloud Practitioner"/>
 </p>
 
 ---
@@ -136,7 +128,7 @@ A full-stack voice-based AI healthcare assistant that allows users to interact w
 
 `Next.js` `React` `TypeScript` `OpenAI API` `PostgreSQL` `Drizzle ORM` `Clerk` `Vercel`
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Repository-A21517?style=for-the-badge&logo=github)](https://github.com/vaishnavimahawar/AI-Medical-Voice-Agent)
+[![Repository](https://img.shields.io/badge/GITHUB-VIEW_REPOSITORY-A21517?style=flat-square&logo=github)](https://github.com/vaishnavimahawar/AI-Medical-Voice-Agent)
 
 </td>
 
@@ -158,6 +150,8 @@ A resume analysis application that evaluates resumes for ATS compatibility, keyw
 **Tech Stack**
 
 `React 18` `TypeScript` `Tailwind CSS` `Node.js` `Express` `Gemini API` `Multer` `pdf-parse`
+
+[![Repository](https://img.shields.io/badge/GITHUB-VIEW_REPOSITORY-A21517?style=flat-square&logo=github)](https://github.com/vaishnavimahawar/ResumeAnalyzer)
 
 </td>
 </tr>
@@ -181,6 +175,8 @@ A Java-based interview preparation platform that generates role-specific questio
 **Tech Stack**
 
 `Java` `NLP` `Machine Learning` `TF-IDF` `REST APIs` `JSON`
+
+[![Repository](https://img.shields.io/badge/GITHUB-VIEW_REPOSITORY-A21517?style=flat-square&logo=github)](https://github.com/vaishnavimahawar/InterviewBuddy)
 
 </td>
 
@@ -285,7 +281,7 @@ I'm always exploring ideas, learning new technologies and turning them into work
 
 <p align="center">
   <a href="mailto:mahawarvaishnavi21@gmail.com">
-    <img src="https://img.shields.io/badge/Let's%20Connect-A21517?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's connect"/>
+    <img src="https://img.shields.io/badge/LET'S_CONNECT-A21517?style=flat-square&logo=gmail&logoColor=white" alt="Let's connect"/>
   </a>
 </p>
 
