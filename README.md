@@ -67,7 +67,7 @@ public class Vaishnavi {
 
 **Hike**
 
-<sub>Nov 2025 – Jan 2026</sub>
+<sub>Feb 2025 – April 2026</sub>
 
 </td>
 <td valign="top">
